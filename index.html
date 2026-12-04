@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stopwatch</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+  <div class="card text-center shadow stopwatch-card">
+    <div class="card-body">
+      <h2 class="mb-4">Stopwatch</h2>
+
+     <div class="timer-wrapper">
+  <div class="timer-circle">
+    <div id="minutes" class="time-box">00</div>
+    <span class="label">MIN</span>
+  </div>
+
+  <div class="timer-circle">
+    <div id="seconds" class="time-box">00</div>
+    <span class="label">SEC</span>
+  </div>
+
+  <div class="timer-circle">
+    <div id="milliseconds" class="time-box">00</div>
+    <span class="label">MS</span>
+  </div>
+</div>
+
+<div class="buttons mt-4 text-center">
+  <button class="btn btn-success" onclick="start()">Start</button>
+  <button class="btn btn-warning" onclick="stop()">Stop</button>
+  <button class="btn btn-danger" onclick="reset()">Reset</button>
+</div>
+    </div>
+  </div>
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>

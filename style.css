@@ -1,0 +1,44 @@
+body {
+  background: #0f172a;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.timer-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.timer-circle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.time-box {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #020617;
+  color: #38bdf8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  font-weight: 700;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.5),
+              0 0 40px rgba(56, 189, 248, 0.3) inset;
+  border: 2px solid rgba(56, 189, 248, 0.6);
+}
+
+.label {
+  margin-top: 8px;
+  color: #a5b4fc;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
